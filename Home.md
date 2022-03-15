@@ -1,0 +1,1 @@
+bardzo ciekawy opis
